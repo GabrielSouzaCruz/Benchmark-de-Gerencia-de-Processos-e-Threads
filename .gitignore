@@ -1,0 +1,10 @@
+# Ignora a pasta de ambiente virtual
+venv/
+env/
+
+# Ignora os arquivos de cache compilados do Python
+__pycache__/
+*.pyc
+
+# Ignora arquivos de sistema (caso use Mac)
+.DS_Store
